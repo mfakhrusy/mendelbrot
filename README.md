@@ -1,4 +1,4 @@
-# Mendelbrot
+# Mandelbrot
 
 Mandelbrot fractal zoom simulation with recursive deep zoom, GPU rendering, and adjustable speed and colors.
 
